@@ -1,0 +1,23 @@
+git clone https://github.com/DikshaSonkusare/Devops_study.git
+
+cd Devops_study
+
+git status
+
+git branch second
+
+git switch second
+
+git add .
+
+git commit -m "committed"
+
+git push -u origin second
+
+git switch main
+
+git pull
+
+git merge second
+
+git push
